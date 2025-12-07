@@ -1,0 +1,6 @@
+services:
+  airflowstockpipeline:
+    image: airflowstockpipeline
+    build:
+      context: .
+      dockerfile: ./Dockerfile
